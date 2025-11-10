@@ -1,0 +1,112 @@
+:root {
+    --main-color: rgb(15, 13, 13);
+    --second-color: rgb(60, 58, 58);
+    --third-color:rgb(74, 13, 134);
+    font-family: sans-serif;
+}
+
+body {
+    width:80%;
+    margin:auto;
+    background-color: var(--second-color);
+ 
+}
+
+input {
+    background-color: var(--main-color);
+    border: none;
+    padding: 10px;
+    border-radius: 3px;
+    color:white;
+}
+.fields .field1 input ,.fields .count input ,.fields .category input
+, .create button ,.search input ,.delete button{
+    width:70%;
+}
+.create button ,.search-button button ,.delete button{
+    padding:10px;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color: var(--third-color);
+    border:none;
+    color:white;
+
+}
+.search-button button{
+    width: 30%;
+    
+}
+.field {
+    display: flex;
+    justify-content: center;
+}
+
+.price-row .total{
+    background-color: red;
+    
+}
+.search-button{
+    display: flex;
+    column-gap: 10%;
+
+}
+.fields .field ,.fields .field1 ,.fields .count
+ ,.fields .category, .fields .create ,.search ,.search-button ,.delete{
+    display: flex;
+  justify-content: center;
+
+}
+.fields{
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    row-gap:10px;
+
+}
+
+.field{
+   
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.head {
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.top {
+    font-size: 30px;
+}
+
+.bottom {
+    font-size: 20px;
+}
+
+.top,
+.bottom {
+    margin-top: 10px;
+}
+table{
+    display: flex;
+ 
+    justify-content: center;
+    color:white;
+    padding-top: 20px;
+  
+}
+th {
+    padding: 0 30px;
+  }
+  #total{
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    background-color: red;
+    color: white;
+    font-size: 16px;
+  }
+  #total::before{
+    content: 'Total: ';
+  }

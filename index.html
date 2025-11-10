@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/master.css">
+    <title>CRUD</title>
+</head>
+<body>
+    <div class="head">
+        <div class="top">CRUDS</div>
+        <div class="bottom">PRODUCT MANAGMENT SYSTEM</div>
+    </div>
+    <div class="fields">
+            <div class="field1" id="field1"><input type="text" placeholder="title"></div>
+       
+        <div class="field">
+            <div class="price-row">
+                <input type="number" placeholder="price">
+                <input type="number" placeholder="tax">
+                <input type="number" placeholder="ADS">
+                <input type="number" placeholder="Discount">
+             
+            </div>
+          
+            <small id="total">1234</small>
+        </div>
+        <div class="count">
+            <input type="number" placeholder="count">
+        </div>
+        <div class="category">
+            <input type="text" placeholder="category">
+        </div>
+        <div class="create">
+            <button id="button">Create</button>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="search">
+        </div>
+        <div class="search-button">
+                <button>Search By Title </button>
+                <button>Search By Category</button>         
+        </div>
+    </div>
+    <table id="dynamin">
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>TITLE</th>
+            <th>PRICE</th>
+            <th>ADS</th>
+            <th>DISCOUNT</th>
+            <th>CATEGORY</th>
+            <th>UPDATE</th>
+            <th>DELETE</th>
+        </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+      <tr>
+        <td>1234</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+        <td>123</td>
+      </tr>
+
+    </tbody>
+
+    </table>
+
+<script src="./js/main.js">
+      const table = document.getElementById("dynamic");
+  const tbody = table.querySelector("tbody");
+  console.log(tbody); // للتأكد أنه موجود
+</script>
+</body>
+</html>
